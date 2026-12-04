@@ -1,0 +1,4 @@
+*.log
+!keep.log 
+cache
+local.txt
